@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Documentations and descriptions](Docs)
+* [Links and Documentation](Docs)
 * [Getting Started](Getting_started)
 * [Features](Features)
 * [Troubleshooting & problems](Troubleshooting)
